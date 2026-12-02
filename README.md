@@ -57,6 +57,24 @@ Isolaris is designed to provide a common infrastructure layer for unrelated appl
 
 *Different applications, one reusable infrastructure framework. The diagram describes conceptual responsibilities rather than a finalized implementation.*
 
+## Planned interfaces
+
+Isolaris is envisioned as a shared lifecycle framework with a command-line interface for developers, automation and CI/CD, and a future desktop interface for visual monitoring and controlled operations. Both interfaces are intended to use the same underlying ownership, verification and recovery rules.
+
+### Command-line interface (CLI)
+
+![Isolaris CLI concept showing execution status, lifecycle outcomes and protected resources](assets/concepts/cli.svg)
+
+*Illustrative terminal output for a future CLI. Commands, output format and version numbers are conceptual.*
+
+### Desktop interface (UI)
+
+![Isolaris desktop UI concept showing the infrastructure overview and execution details](assets/concepts/desktop-ui.svg)
+
+*Illustrative desktop application with simulated data. The interface is intended to expose execution status, resource ownership, lifecycle evidence and controlled recovery without bypassing the core framework.*
+
+Both images are design concepts, not screenshots of implemented software or evidence of current capabilities.
+
 ## The lifecycle
 
 The Isolaris lifecycle model is organized around six responsibilities:
